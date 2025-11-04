@@ -1,16 +1,34 @@
-# lokasi_flutter
+# 📍 Aplikasi Flutter: Akses Lokasi dengan GPS
 
-A new Flutter project.
+Aplikasi Flutter sederhana namun interaktif yang menampilkan **lokasi perangkat secara real-time** menggunakan GPS.  
+Aplikasi ini juga mengubah koordinat menjadi **alamat lengkap (kelurahan, kecamatan, dan kota)** menggunakan fitur *reverse geocoding*.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🧭 Deskripsi Singkat
+Proyek ini dikembangkan untuk **Modul 12 — Akses Lokasi dengan GPS di Flutter**.  
+Tujuan utamanya adalah mempelajari cara:
+- Mengambil **koordinat latitude & longitude** perangkat.
+- Mengonversi koordinat menjadi alamat menggunakan paket **geocoding**.
+- Menangani **izin lokasi (permission)** di Android.
+- Menampilkan data lokasi secara **real-time dan responsif** menggunakan `setState()`.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🎯 Tujuan Praktikum
+- Memahami cara kerja GPS di Flutter dengan paket **geolocator**.  
+- Menerapkan **reverse geocoding** untuk mengubah koordinat menjadi alamat.  
+- Menangani status izin lokasi: *denied*, *deniedForever*, dan *granted*.  
+- Membuat antarmuka yang menarik menggunakan **Scaffold**, **Card**, dan **ElevatedButton**.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🧩 Teknologi yang Digunakan
+| Komponen | Deskripsi |
+|-----------|------------|
+| **Framework** | Flutter SDK (versi stabil terbaru) |
+| **Editor** | Android Studio / Visual Studio Code |
+| **Paket Flutter** | `geolocator: ^11.0.0`, `geocoding: ^3.0.0`, `google_fonts: ^6.1.0` |
+| **Platform Uji** | Android dengan GPS aktif |
+
+---
